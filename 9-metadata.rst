@@ -172,13 +172,9 @@ The :html:`<dc:subject>` element
 
 #.	Each :html:`<dc:subject>` has the :html:`id` attribute set to :value:`subject-#`, where # is a number starting at :value:`1`, without leading zeros, that increments with each subject.
 
-#.	The :html:`<dc:subject>` elements are arranged sequentially in a single block.
-
 #.	:html:`<dc:subject>` values are sourced from `Library of Congress Subject Headings <https://id.loc.gov/authorities/subjects.html>`__.
 
-#.	If the transcription for the ebook comes from Project Gutenberg, the values of the :html:`<dc:subject>` elements come from the Project Gutenberg “bibrec” page for the ebook. Otherwise, the values come from the `Library of Congress catalog <https://catalog.loc.gov>`__ listing for the book.
-
-#.	After the block of :html:`<dc:subject>` elements there is a block of :html:`<meta property="authority" refines="#subject-N">` and :html:`<meta property="term" refines="#subject-N">` element pairs.
+#.	Each :html:`<dc:subject>` is followed by an :html:`<meta property="authority" refines="#subject-N">` and :html:`<meta property="term" refines="#subject-N">` element pair.
 
 	#.	:html:`<meta property="authority" refines="#subject-N">` contains the source for the category. For Library of Congress categories, the value is :value:`LCSH`.
 
@@ -188,7 +184,7 @@ The :html:`<dc:subject>` element
 
 		#.	Term IDs of subject headings that do not have LCSH identifiers or NACOAF identifiers in the Library of Congress system are set to `Unknown`.
 
-	.. class:: no-numbering
+.. class:: no-numbering
 
 Examples
 ~~~~~~~~
@@ -198,15 +194,15 @@ This example shows how to mark up the subjects for :italics:`A Voyage to Arcturu
 .. code:: html
 
 	<dc:subject id="subject-1">Science fiction</dc:subject>
-	<dc:subject id="subject-2">Psychological fiction</dc:subject>
-	<dc:subject id="subject-3">Quests (Expeditions) -- Fiction</dc:subject>
-	<dc:subject id="subject-4">Life on other planets -- Fiction</dc:subject>
 	<meta property="authority" refines="#subject-1">LCSH</meta>
 	<meta property="term" refines="#subject-1">sh85118629</meta>
+	<dc:subject id="subject-2">Psychological fiction</dc:subject>
 	<meta property="authority" refines="#subject-2">LCSH</meta>
 	<meta property="term" refines="#subject-2">sh85108438</meta>
+	<dc:subject id="subject-3">Quests (Expeditions) -- Fiction</dc:subject>
 	<meta property="authority" refines="#subject-3">LCSH</meta>
 	<meta property="term" refines="#subject-3">sh2008110314</meta>
+	<dc:subject id="subject-4">Life on other planets -- Fiction</dc:subject>
 	<meta property="authority" refines="#subject-4">LCSH</meta>
 	<meta property="term" refines="#subject-4">sh2008106912</meta>
 
