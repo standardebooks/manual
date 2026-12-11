@@ -266,7 +266,9 @@ Images that are explicitly marked as CC0 from these museums can be used without 
 
 -	`Thorvaldsens Museum <https://kataloget.thorvaldsensmuseum.dk/en/results?q=&level%5B%5D=B>`__ (CC0 items have a “0” icon under the picture, which links to the “Copyright” page, which links to the CC0 license.)
 
--	`The Walters Art Museum <https://art.thewalters.org/>`__ (Public domain items are listed as "CC Creative Commons License" which links to a CC0 rights page.)
+-	`The Walters Art Museum <https://art.thewalters.org/>`__ (Public domain items are listed as “CC Creative Commons License” which links to a CC0 rights page.)
+
+-	`Web Umenia <https://www.webumenia.sk>`__ (Public domain items list ”public domain” in the “Licence” field; about page links the “public domain” statement to a PDM license.)
 
 -	`Yale Center for British Art <https://collections.britishart.yale.edu/?utf8=%E2%9C%93&f%5Bcollection_ss%5D%5B%5D=Paintings+and+Sculpture&range%5BearliestDate_is%5D%5Bbegin%5D=1614&range%5BearliestDate_is%5D%5Bend%5D=1900&search_field=all_fields&q=>`__ (CC0 items have a “0 Public Domain” icon under the picture, which links to the CC0 license.)
 
