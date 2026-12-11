@@ -199,10 +199,10 @@ This example shows how to mark up the subjects for :italics:`A Voyage to Arcturu
 	<dc:subject id="subject-2">Psychological fiction</dc:subject>
 	<meta property="authority" refines="#subject-2">LCSH</meta>
 	<meta property="term" refines="#subject-2">sh85108438</meta>
-	<dc:subject id="subject-3">Quests (Expeditions) -- Fiction</dc:subject>
+	<dc:subject id="subject-3">Quests (Expeditions)--Fiction</dc:subject>
 	<meta property="authority" refines="#subject-3">LCSH</meta>
 	<meta property="term" refines="#subject-3">sh2008110314</meta>
-	<dc:subject id="subject-4">Life on other planets -- Fiction</dc:subject>
+	<dc:subject id="subject-4">Life on other planets--Fiction</dc:subject>
 	<meta property="authority" refines="#subject-4">LCSH</meta>
 	<meta property="term" refines="#subject-4">sh2008106912</meta>
 
